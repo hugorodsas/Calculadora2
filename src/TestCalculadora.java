@@ -50,3 +50,16 @@ public class TestCalculadora {
     }
 }
 
+/*
+ * OperacionNoValidaException hereda de Exception
+ * porque es una excepción comprobada.
+ *
+ * El compilador obliga a capturarla o declararla con throws.
+ *
+ * ArithmeticException no necesita declararse porque
+ * es una excepción no comprobada (RuntimeException).
+ *
+ * throw sirve para lanzar una excepción.
+ * throws sirve para declarar que un método puede propagarla.
+ */
+
